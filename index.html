@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<!--
+Nama: Karistin Simbolon
+Nim : 2482003
+-->
+<head>
+    <meta charset="uft-8">
+    <meta name="viewport" content="width=devicewidth, initial-scale=1" />
+    <title>Websiteku</title>
+    <style>
+       :root{
+        --maxw: 1100px;
+        --gap: 16px;
+       }
+       *{box-sizing: border-box
+    }
+    body{
+        margin: 0;
+        font-family: system-ui, arial, sans-serif;
+        line-height: 1.6; /* mengatur jarak antar baris kata*/
+        color: rgb(60, 63, 193)
+
+
+    }
+    .page{
+        display: grid;
+        grid-template-areas: 
+            "header header"
+            "main aside"
+            "footer footer";
+        grid-template-columns: 4fr 1fr; /* 80% 20% */
+        gap: var(--gap);
+        max-width: var(--maxw);
+        margin: 0 auto;
+        padding: 16px;
+    }
+    header{
+        grid-area: header;
+        display: flex;
+        align-items: center;
+        border-bottom: 1px solid #eeeeee;
+        padding-bottom: 10px;
+    }
+    .logo{
+        width: 72px;
+        height: 72px;
+        display: flex;
+        align-items: center;
+        justify-items: center;
+    }
+    nav{
+        margin-left: auto;
+    }
+    .nav{
+        display: flex;
+        gap: 12px;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    main{
+        grid-area: main;
+    }
+    aside{
+        grid-area: aside;
+    }
+    .card{
+        border: 1px solid #46618b;
+        border-radius: 12px;
+        margin-bottom: var(--gap);
+        background: #d4d3dc;
+    }
+    footer{
+        grid-area: footer;
+        border-top: 1px solid #3454bc;
+        padding-top: 10px;
+        color: #071896;
+        font-size: .9rem;
+    }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!--menggunakan Header untuk Navigation-->
+        <header>
+            <div class="logo" aria-label="logo"></div>
+            <img src="img/logo.png" alt="LOGO UNAI">
+            <nav aria-label="Main Navigation">
+                <ul class="nav">
+                    <li>Home</li>
+                    <li><a href="about.html">About</a></li>
+                    <li>My holiday</li>
+                    <li>Contact</li>
+                </ul>
+            </nav>
+        </header>
+        <main id="Home">
+            <h1>Website</h1>
+            <p>
+                Selamat datang di website sederhana 
+                dimana aku buat website ini untuk memenuhi
+                tugas dari pemograman web1.
+            </p>
+        </main>
+        <aside aria-label="Side Menu">
+            <div class="card">
+                <h3>Menu Tambahan</h3>
+                <ul>
+                    <li>Menu 1</li>
+                    <li>Menu 2</li>
+                    <li>Menu 3</li>
+                </ul>
+
+            </div>
+            <div class="card">
+                <h3>Pesan Sponsor</h3>
+                <p>
+                   Disini disuruh kasih beberapa item contoh link
+		   iklan/gambar iklan
+                   asal jangan iklan judi online.
+                </p>
+            </div>
+        </aside>
+        <footer>
+            2025 &copy; Karistin Simbolon
+        </footer>
+    </div>
+</body>
+</html>
